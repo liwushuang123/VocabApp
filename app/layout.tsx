@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import LayoutShell from "@/components/ui/LayoutShell";
+import { Analytics } from '@vercel/analytics/next';
 
 export const metadata: Metadata = {
   title: "VocabApp",
@@ -34,6 +35,7 @@ export default function RootLayout({
     <html lang="en">
       <body className="bg-gray-50 text-gray-900 min-h-screen">
         <LayoutShell>{children}</LayoutShell>
+        <Analytics />
       </body>
     </html>
   );
